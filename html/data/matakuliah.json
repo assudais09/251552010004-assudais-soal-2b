@@ -1,0 +1,10 @@
+{
+  "jurusan": "Sistem Informasi",
+  "semester": "Genap 2025/2026",
+  "jadwal": [
+    { "matakuliah": "Networking and Cloud Computing", "dosen": "Dr. Ahmad Fauzi", "hari": "Senin", "jam": "08:00 - 10:00", "ruang": "A101" },
+    { "matakuliah": "Basis Data Lanjut", "dosen": "Dr. Siti Rahayu", "hari": "Selasa", "jam": "10:00 - 12:00", "ruang": "B202" },
+    { "matakuliah": "Pemrograman Web", "dosen": "Dr. Budi Santoso", "hari": "Rabu", "jam": "13:00 - 15:00", "ruang": "C303" },
+    { "matakuliah": "Keamanan Jaringan", "dosen": "Dr. Citra Lestari", "hari": "Kamis", "jam": "08:00 - 10:00", "ruang": "D404" }
+  ]
+}

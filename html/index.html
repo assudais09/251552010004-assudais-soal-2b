@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAMPUS_PLACEHOLDER — Jadwal Kuliah</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="/auth-config.js"></script>
+  <script>if (sessionStorage.getItem('logged_in') !== '1') window.location.href = '/login.html';</script>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="index.html" class="active">🏠 Beranda</a>
+      <a href="jadwal.html">📅 Jadwal</a>
+      <a href="info.html">ℹ️ Info</a>
+      <a href="#" class="btn-logout" onclick="logout(); return false;">🔒 Logout</a>
+    </nav>
+    <div class="hero">
+      <span class="hero-emoji">🎓</span>
+      <h1>Jadwal Kuliah JURUSAN_PLACEHOLDER</h1>
+      <p>Sistem informasi jadwal perkuliahan JURUSAN_PLACEHOLDER KAMPUS_PLACEHOLDER — Semester SEMESTER_PLACEHOLDER.</p>
+      <a href="jadwal.html" class="btn">Lihat Jadwal</a>
+      <a href="info.html" class="btn btn-outline">Info Jurusan</a>
+    </div>
+    <div class="card">
+      <h2>📌 Informasi</h2>
+      <p>Portal jadwal kuliah JURUSAN_PLACEHOLDER KAMPUS_PLACEHOLDER untuk semester SEMESTER_PLACEHOLDER.</p>
+    </div>
+    <div class="card">
+      <h2>📚 Mata Kuliah</h2>
+      <p><strong>Networking and Cloud Computing</strong> — UAS Praktik 2026</p>
+      <p>Topik: Docker Compose, Dockerfile, ARG, Bind Mount, Volumes, Secrets, dan Login/Logout.</p>
+    </div>
+    <footer>
+      <p>Dibangun dengan Docker &amp; Nginx · Networking and Cloud Computing · UAS 2026</p>
+    </footer>
+  </div>
+  <script>
+    function logout() {
+      sessionStorage.removeItem('logged_in');
+      window.location.href = '/login.html';
+    }
+  </script>
+</body>
+</html>

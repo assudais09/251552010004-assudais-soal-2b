@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAMPUS_PLACEHOLDER — Info Jurusan</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="/auth-config.js"></script>
+  <script>if (sessionStorage.getItem('logged_in') !== '1') window.location.href = '/login.html';</script>
+</head>
+<body>
+  <div class="container">
+    <nav>
+      <a href="index.html">🏠 Beranda</a>
+      <a href="jadwal.html">📅 Jadwal</a>
+      <a href="info.html" class="active">ℹ️ Info</a>
+      <a href="#" class="btn-logout" onclick="logout(); return false;">🔒 Logout</a>
+    </nav>
+    <div class="page-header">
+      <h1>ℹ️ Info Jurusan</h1>
+      <p>Informasi program studi JURUSAN_PLACEHOLDER KAMPUS_PLACEHOLDER.</p>
+    </div>
+    <div class="card">
+      <h2>🏛️ Program Studi</h2>
+      <p>JURUSAN_PLACEHOLDER adalah program studi di KAMPUS_PLACEHOLDER yang berfokus pada pengembangan teknologi informasi dan sistem komputer.</p>
+    </div>
+    <div class="card">
+      <h2>🛠️ Teknologi yang Digunakan</h2>
+      <p>Sistem jadwal ini dibangun menggunakan:</p>
+      <div style="margin-top:12px;">
+        <span class="skill-badge">Docker</span>
+        <span class="skill-badge">Nginx</span>
+        <span class="skill-badge">Docker Secrets</span>
+        <span class="skill-badge">Bind Mount</span>
+        <span class="skill-badge">ARG Dockerfile</span>
+      </div>
+    </div>
+    <footer>
+      <p>Dibangun dengan Docker &amp; Nginx · Networking and Cloud Computing · UAS 2026</p>
+    </footer>
+  </div>
+  <script>
+    function logout() {
+      sessionStorage.removeItem('logged_in');
+      window.location.href = '/login.html';
+    }
+  </script>
+</body>
+</html>

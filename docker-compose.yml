@@ -1,0 +1,29 @@
+services:
+  web-jadwal:
+    build:
+      context: .
+      # Meneruskan nilai ARG ke Dockerfile saat proses build
+      args:
+        - KAMPUS_PLACEHOLDER=Institut Teknologi
+        - JURUSAN_PLACEHOLDER=Teknik Informatika
+        - SEMESTER_PLACEHOLDER=Genap 2026
+    
+    # Expose port container (80) ke host (misalnya 8080)
+    ports:
+      - "8302:80"
+    
+    # Bind mount matakuliah.json agar data bisa diubah langsung dari host tanpa perlu rebuild image
+    volumes:
+      - ./html/data/matakuliah.json:/usr/share/nginx/html/data/matakuliah.json
+    
+    # Daftar secrets yang dipakai oleh service ini
+    secrets:
+      - username.txt
+      - password.txt
+
+# Mendefinisikan setiap secret (top-level) dan path file-nya di host
+secrets:
+  username.txt:
+    file: ./secrets/username.txt
+  password.txt:
+    file: ./secrets/password.txt
